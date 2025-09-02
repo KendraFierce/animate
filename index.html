@@ -1,0 +1,20 @@
+<!-- Load Lottie Web Component -->
+<script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
+
+<!-- Container with futuristic 3D background -->
+<div style="position: relative; width: 350px; height: 350px; overflow: hidden; border-radius: 20px;
+    background: radial-gradient(circle at 50% 50%, #6b4eff, #00ff99, #ffd700);">
+    
+    <!-- Optional glowing shapes for depth -->
+    <div style="position:absolute; width: 400px; height: 400px; background: rgba(255,255,255,0.05); 
+        border-radius: 50%; top:-50px; left:-50px; filter: blur(50px);"></div>
+    <div style="position:absolute; width: 300px; height: 300px; background: rgba(255,255,255,0.03); 
+        border-radius: 50%; bottom:-30px; right:-30px; filter: blur(40px);"></div>
+
+    <!-- Your Lottie animation -->
+    <dotlottie-wc 
+        src="https://lottie.host/fc4fec81-5e74-4d87-9910-cc79d54c6aca/Mwn2ZzzbdL.lottie" 
+        style="width: 350px; height: 350px; position: absolute; top: 0; left: 0;" 
+        speed="1" autoplay loop>
+    </dotlottie-wc>
+</div>
